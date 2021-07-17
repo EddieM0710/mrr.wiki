@@ -1,1 +1,2 @@
-[Home](..)Main Control Page
+[Home](..)
+# Main Control Page
