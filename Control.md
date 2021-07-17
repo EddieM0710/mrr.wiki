@@ -1,2 +1,2 @@
-[Home](..)
+[Home](../wiki)
 # Main Control Page
